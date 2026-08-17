@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pune Home Tutors — Verified Home &amp; Online Tutors in Pune</title>
+<meta name="description" content="Pune Home Tutors matches your child with verified, experienced teachers for every board and every subject. Home tuition and online classes across Kothrud, Baner, Wakad, Hinjewadi and 15+ Pune neighbourhoods.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23B9862E'%3E%3Cpath d='M12 2 1 7l11 5 9-4.09V17h2V7L12 2zm0 7.18L4.24 6 12 3.82 19.76 6 12 9.18zM5 13.18v3.64C5 19.1 8.13 21 12 21s7-1.9 7-4.18v-3.64l-7 3.18-7-3.18z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --cream:#F8F6EF;
+  --cream-alt:#F0EDE1;
+  --navy:#12213E;
+  --navy-2:#1C2E52;
+  --gold:#B9862E;
+  --gold-dark:#93691F;
+  --emerald:#1F6A4C;
+  --emerald-dark:#154B36;
+  --ink:#2A2822;
+  --muted:#726F65;
+  --line:#E3DECB;
+  --white:#ffffff;
+  --shadow: 0 20px 50px -20px rgba(18,33,62,0.25);
+  --radius: 4px;
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{
+  font-family:'Playfair Display',serif;
+  color:var(--navy);
+  margin:0;
+  line-height:1.15;
+  font-weight:600;
+}
+p{margin:0;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+img{max-width:100%;display:block;}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
+.container{
+  width:100%;
+  max-width:1120px;
+  margin:0 auto;
+  padding:0 24px;
+}
+.eyebrow{
+  display:inline-block;
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:14px;
+}
+section{padding:96px 0;}
+.section-head{max-width:640px;margin-bottom:56px;}
+.section-head p{color:var(--muted);font-size:17px;margin-top:16px;}
+.section-alt{background:var(--cream-alt);}
+.divider{height:1px;background:var(--line);border:0;}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:15px 30px;
+  border-radius:999px;
+  font-weight:600;
+  font-size:15px;
+  border:1px solid transparent;
+  transition:all .2s ease;
+  white-space:nowrap;
+}
+.btn-primary{background:var(--navy);color:#fff;}
+.btn-primary:hover{background:var(--navy-2);transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(18,33,62,0.45);}
+.btn-outline{background:transparent;border-color:var(--navy);color:var(--navy);}
+.btn-outline:hover{background:var(--navy);color:#fff;}
+.btn-accent{background:var(--gold);color:#fff;}
+.btn-accent:hover{background:var(--gold-dark);transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(193,96,47,0.45);}
+.btn-whatsapp{background:#fff;border-color:var(--line);color:var(--navy);}
+.btn-whatsapp:hover{border-color:var(--gold);color:var(--gold);}
+.btn-block{width:100%;}
+.btn[disabled]{opacity:.6;cursor:not-allowed;transform:none !important;}
+
+/* ============ HEADER ============ */
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,248,241,0.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 24px;
+  max-width:1120px;margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:#F3E7CC;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold);
+  flex-shrink:0;
+}
+.brand-text .name{font-family:'Playfair Display',serif;font-weight:700;font-size:19px;color:var(--navy);}
+.brand-text .est{font-size:10.5px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;}
+nav.main-nav{display:flex;align-items:center;gap:30px;}
+nav.main-nav a{font-size:14.5px;font-weight:500;color:var(--ink);transition:color .15s;}
+nav.main-nav a:hover{color:var(--gold);}
+.nav-actions{display:flex;align-items:center;gap:12px;}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  width:42px;height:42px;align-items:center;justify-content:center;color:var(--navy);
+}
+.mobile-nav{
+  display:none;flex-direction:column;gap:2px;
+  background:var(--cream);border-top:1px solid var(--line);
+  padding:10px 24px 20px;
+}
+.mobile-nav a{padding:12px 4px;font-size:15px;font-weight:500;border-bottom:1px solid var(--line);}
+.mobile-nav.open{display:flex;}
+
+@media (max-width:860px){
+  nav.main-nav{display:none;}
+  .nav-actions .btn-label-desktop{display:none;}
+  .menu-toggle{display:flex;}
+}
+
+/* ============ HERO ============ */
+.hero{padding:72px 0 40px;}
+.hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:64px;align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 16px;border:1px solid var(--line);border-radius:999px;
+  font-size:13px;color:var(--muted);background:#fff;margin-bottom:28px;
+}
+.badge svg{color:var(--gold);flex-shrink:0;}
+.hero h1{font-size:52px;letter-spacing:-0.5px;}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--navy);display:block;}
+.hero-copy{margin-top:24px;font-size:18px;color:var(--muted);max-width:520px;}
+.hero-copy strong{color:var(--ink);font-weight:600;}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px;}
+.stat-row{display:flex;gap:48px;margin-top:64px;flex-wrap:wrap;}
+.stat .num{font-family:'Playfair Display',serif;font-size:34px;font-weight:700;color:var(--navy);}
+.stat .num sup{color:var(--gold);font-size:22px;top:-14px;}
+.stat .label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:4px;}
+
+.hero-visual{position:relative;}
+.arch{
+  position:relative;
+  border-radius:280px 280px 16px 16px;
+  overflow:hidden;
+  aspect-ratio:3/3.6;
+  background:linear-gradient(160deg,#F3E7CC 0%,#E9DFC2 45%,#DCE7DC 100%);
+  box-shadow:var(--shadow);
+}
+.arch svg{position:absolute;inset:0;width:100%;height:100%;}
+.testimonial-float{
+  position:absolute;left:-16px;bottom:36px;
+  background:#fff;border-radius:14px;padding:20px 22px;
+  box-shadow:var(--shadow);max-width:250px;border:1px solid var(--line);
+}
+.stars{color:var(--gold);font-size:14px;letter-spacing:2px;margin-bottom:10px;}
+.testimonial-float p{font-family:'Playfair Display',serif;font-size:16px;color:var(--navy);font-weight:600;line-height:1.35;}
+.testimonial-float span{display:block;margin-top:10px;font-size:12.5px;color:var(--muted);}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:48px;}
+  .hero h1{font-size:38px;}
+  .hero-visual{order:-1;width:100%;max-width:340px;margin:0 auto;min-width:0;}
+  .testimonial-float{left:8px;bottom:-24px;max-width:220px;padding:16px 18px;}
+}
+
+/* ============ HOW IT WORKS ============ */
+.steps{display:grid;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;}
+.step{display:grid;grid-template-columns:90px 1fr 50px;align-items:start;gap:24px;padding:34px 32px;border-bottom:1px solid var(--line);}
+.step:last-child{border-bottom:none;}
+.step-num{font-family:'Playfair Display',serif;font-size:38px;font-weight:700;color:var(--line);}
+.step h3{font-size:22px;margin-bottom:10px;}
+.step p{color:var(--muted);font-size:15.5px;max-width:520px;}
+.step-icon{color:var(--gold);justify-self:end;}
+@media (max-width:640px){
+  .step{grid-template-columns:50px 1fr;padding:26px 22px;}
+  .step-icon{display:none;}
+  .step-num{font-size:28px;}
+}
+
+/* ============ BOARDS ============ */
+.board-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.board-card{
+  border:1px solid var(--line);border-radius:14px;background:#fff;
+  padding:26px 22px;transition:border-color .2s, transform .2s;
+}
+.board-card:hover{border-color:var(--emerald);transform:translateY(-3px);box-shadow:0 12px 24px -16px rgba(63,122,92,0.35);}
+.board-card svg{color:var(--emerald);margin-bottom:16px;}
+.board-card h4{font-size:18px;margin-bottom:4px;}
+.board-card span{font-size:13.5px;color:var(--muted);}
+@media (max-width:760px){.board-grid{grid-template-columns:repeat(2,1fr);}}
+
+.subjects-label{margin-top:56px;margin-bottom:18px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);}
+.chip-row{display:flex;flex-wrap:wrap;gap:10px;}
+.chip{
+  padding:9px 18px;border:1px solid var(--line);border-radius:999px;
+  font-size:14px;color:var(--ink);background:#fff;transition:border-color .15s, color .15s;
+}
+.chip:hover{border-color:var(--emerald);color:var(--emerald-dark);}
+
+/* ============ AREAS ============ */
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 40px;margin-top:12px;}
+.area-item{display:flex;align-items:center;gap:10px;padding:14px 4px;border-bottom:1px solid var(--line);color:var(--ink);font-size:15.5px;}
+.area-item svg{color:var(--gold);flex-shrink:0;}
+@media (max-width:700px){.area-grid{grid-template-columns:repeat(2,1fr);gap:0 20px;}}
+@media (max-width:460px){.area-grid{grid-template-columns:1fr;}}
+
+/* ============ WHY US ============ */
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.why-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:32px;}
+.why-card svg{color:var(--gold);margin-bottom:18px;}
+.why-card h3{font-size:20px;margin-bottom:10px;}
+.why-card p{color:var(--muted);font-size:15px;}
+@media (max-width:760px){.why-grid{grid-template-columns:1fr;}}
+
+/* ============ GET STARTED / FORMS ============ */
+.get-started{text-align:center;}
+.get-started .section-head{margin:0 auto 40px;text-align:center;}
+.get-started .section-head p{margin-left:auto;margin-right:auto;}
+.form-shell{max-width:980px;margin:0 auto;text-align:left;display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:start;}
+.form-illustration{
+  position:relative;height:360px;border-radius:22px;overflow:hidden;
+  background:linear-gradient(165deg,#F3E7CC 0%,#E7DEC4 50%,#DCE9DE 100%);
+  box-shadow:var(--shadow);
+}
+.form-illustration svg{
+  position:absolute;inset:0;width:100%;height:100%;
+  opacity:0;transform:translateY(10px);
+  transition:opacity .35s ease, transform .35s ease;
+}
+.form-illustration svg.active{opacity:1;transform:translateY(0);}
+.tabs{
+  display:grid;grid-template-columns:1fr 1fr;
+  border:1px solid var(--line);border-radius:999px;background:#fff;padding:5px;margin-bottom:28px;
+}
+.tab-btn{
+  padding:13px 10px;border-radius:999px;border:0;background:transparent;
+  font-weight:600;font-size:15px;color:var(--muted);transition:all .2s;
+}
+.tab-btn.active{background:var(--navy);color:#fff;}
+.form-panel{display:none;border:1px solid var(--line);border-radius:16px;background:#fff;padding:36px;}
+.form-panel.active{display:block;}
+@media (max-width:820px){
+  .form-shell{grid-template-columns:1fr;}
+  .form-illustration{height:190px;order:-1;max-width:320px;margin:0 auto;}
+}
+.field{margin-bottom:20px;}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:8px;text-align:left;}
+.field .req{color:var(--gold);}
+.field input[type=text],
+.field input[type=tel],
+.field input[type=email],
+.field select,
+.field textarea{
+  width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:15px;color:var(--ink);background:#fdfcf9;
+  transition:border-color .15s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);outline:none;}
+.field textarea{resize:vertical;min-height:90px;}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media (max-width:560px){.field-row{grid-template-columns:1fr;}}
+.radio-row{display:flex;gap:22px;flex-wrap:wrap;margin-top:6px;}
+.radio-opt{display:flex;align-items:center;gap:8px;font-size:15px;}
+.radio-opt input{accent-color:var(--gold);width:17px;height:17px;}
+.form-actions{margin-top:8px;display:flex;flex-direction:column;gap:12px;}
+.form-note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px;}
+.form-status{
+  display:none;padding:14px 16px;border-radius:10px;font-size:14.5px;margin-bottom:20px;
+}
+.form-status.show{display:block;}
+.form-status.ok{background:#EAF4EC;color:#2A6B3B;border:1px solid #CBE6D0;}
+.form-status.err{background:#FBEAE7;color:#A3402A;border:1px solid #F2CFC7;}
+.form-status.info{background:#FCF3E6;color:#8A5A1F;border:1px solid #F2E0BE;}
+.or-sep{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;margin:2px 0;}
+.or-sep::before,.or-sep::after{content:'';flex:1;height:1px;background:var(--line);}
+
+/* ============ TESTIMONIALS ============ */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.review-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:28px;}
+.review-card .stars{margin-bottom:16px;}
+.review-card p{font-size:15.5px;color:var(--ink);min-height:80px;}
+.review-card .who{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);}
+.review-card .who b{display:block;color:var(--navy);font-size:15px;}
+.review-card .who span{font-size:13px;color:var(--muted);}
+@media (max-width:820px){.review-grid{grid-template-columns:1fr;}}
+
+/* ============ FAQ ============ */
+.faq-toggle{
+  display:inline-flex;gap:4px;border:1px solid var(--line);border-radius:999px;
+  background:#fff;padding:5px;margin-bottom:32px;
+}
+.faq-toggle-btn{
+  padding:10px 22px;border-radius:999px;border:0;background:transparent;
+  font-weight:600;font-size:14px;color:var(--muted);transition:all .2s;
+}
+.faq-toggle-btn.active{background:var(--navy);color:#fff;}
+.faq-list{border-top:1px solid var(--line);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-item[hidden]{display:none;}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  background:none;border:0;padding:24px 4px;text-align:left;
+  font-family:'Playfair Display',serif;font-size:19px;color:var(--navy);font-weight:600;
+}
+.faq-q svg{flex-shrink:0;transition:transform .25s;color:var(--gold);}
+.faq-item.open .faq-q svg{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 4px 24px;color:var(--muted);font-size:15.5px;max-width:640px;}
+
+/* ============ FOOTER ============ */
+footer{background:var(--navy);color:#D8DCE6;padding:72px 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px;margin-bottom:56px;}
+footer h4{color:#fff;font-size:20px;margin-bottom:14px;}
+footer p{color:#AEB6C9;font-size:14.5px;max-width:340px;}
+.footer-founder{margin-top:20px;font-size:13.5px;color:#8D95AC;}
+.footer-founder b{color:#D8DCE6;}
+.footer-links li{margin-bottom:12px;}
+.footer-links a{font-size:14.5px;color:#C7CCDC;transition:color .15s;}
+.footer-links a:hover{color:var(--gold);}
+.footer-contact li{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-size:14.5px;color:#C7CCDC;}
+.footer-contact svg{color:var(--gold);flex-shrink:0;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:24px;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  font-size:13px;color:#8D95AC;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:36px;}}
+
+/* ============ FLOATING ACTION BUTTONS ============ */
+.float-stack{
+  position:fixed;right:22px;bottom:22px;z-index:90;
+  display:flex;flex-direction:column;align-items:flex-end;gap:12px;
+}
+.float-btn{
+  display:flex;align-items:center;gap:10px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:14px 20px;box-shadow:var(--shadow);font-weight:600;font-size:14.5px;color:var(--navy);
+  transition:transform .2s, border-color .2s;
+}
+.float-btn:hover{transform:translateY(-2px);border-color:var(--gold);}
+.wa-float svg{color:#25D366;}
+.call-float svg{color:var(--emerald);}
+.email-float svg{color:var(--gold);}
+@media (max-width:500px){
+  .float-btn span{display:none;}
+  .float-btn{padding:14px;}
+}
+
+/* utility */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+section[id]{scroll-margin-top:90px;}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="nav-wrap">
+    <a href="#top" class="brand">
+      <span class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 1 7l11 5 9-4.09V17h2V7L12 2zm0 7.18L4.24 6 12 3.82 19.76 6 12 9.18zM5 13.18v3.64C5 19.1 8.13 21 12 21s7-1.9 7-4.18v-3.64l-7 3.18-7-3.18z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="name">Pune Home Tutors</span><br>
+        <span class="est">Est. 2025 · Pune</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#how-it-works">How it works</a>
+      <a href="#boards">Boards &amp; Subjects</a>
+      <a href="#areas">Areas we cover</a>
+      <a href="#why-us">Why us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#get-started" data-tab="parent" class="btn btn-primary btn-label-desktop">Request a Tutor</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#how-it-works">How it works</a>
+    <a href="#boards">Boards &amp; Subjects</a>
+    <a href="#areas">Areas we cover</a>
+    <a href="#why-us">Why us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
+    <a href="#get-started" data-tab="parent" style="border-bottom:none;color:var(--gold);">Request a Tutor →</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div id="top"></div>
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Serving families across Pune
+      </span>
+      <h1>The right tutor,<em>at your doorstep.</em></h1>
+      <p class="hero-copy">Pune Home Tutors matches your child with verified, experienced teachers for <strong>every board and every subject</strong>. Home tuition and online classes across Kothrud, Baner, Wakad, Hinjewadi and 15+ Pune neighbourhoods.</p>
+      <div class="hero-ctas">
+        <a href="#get-started" data-tab="parent" class="btn btn-primary">Request a Tutor</a>
+        <a href="https://wa.me/919122701828?text=Hi%2C%20I%27m%20looking%20for%20a%20home%20tutor%20in%20Pune." target="_blank" rel="noopener" class="btn btn-outline">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.1L2 22l5.1-1.6A11 11 0 1 0 20.5 3.5zM12 20a9 9 0 0 1-4.6-1.3l-.3-.2-3 1 1-2.9-.2-.3A9 9 0 1 1 12 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.3 7.3 0 0 1-2.1-1.3 8 8 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5.2-.4c.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7s1.8 2.8 4.4 3.8a5 5 0 0 0 2.9.6c.6-.1 1.6-.7 1.8-1.3s.2-1.1.2-1.2-.1-.2-.3-.3z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><div class="num">120+</div><div class="label">Verified Tutors</div></div>
+        <div class="stat"><div class="num">480+</div><div class="label">Families Served</div></div>
+        <div class="stat"><div class="num">15+</div><div class="label">Pune Areas</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="arch">
+        <svg viewBox="0 0 400 460" preserveAspectRatio="xMidYMax slice">
+          <circle cx="200" cy="150" r="230" fill="#E9DFC2" opacity="0.5"/>
+          <g transform="translate(78,220)">
+            <rect x="0" y="120" width="244" height="14" rx="7" fill="#12213E" opacity="0.85"/>
+            <rect x="20" y="60" width="70" height="66" rx="6" fill="#fff" opacity="0.9"/>
+            <rect x="100" y="30" width="70" height="96" rx="6" fill="#B9862E"/>
+            <rect x="180" y="70" width="55" height="56" rx="6" fill="#fff" opacity="0.9"/>
+            <circle cx="135" cy="-10" r="34" fill="#12213E"/>
+            <path d="M100 40 q35 -30 70 0" stroke="#12213E" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <rect x="80" y="10" width="110" height="26" rx="13" fill="#fff"/>
+            <path d="M92 22 h86" stroke="#B9862E" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(160,60)" opacity="0.9">
+            <path d="M0 30 L40 10 L80 30 L40 50 Z" fill="#12213E"/>
+            <path d="M15 36 v18 q25 12 50 0 v-18" fill="none" stroke="#12213E" stroke-width="4"/>
+          </g>
+        </svg>
+      </div>
+      <div class="testimonial-float">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Marks jumped from 62% to 89%&rdquo;</p>
+        <span>— Neha's parent, Baner</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how-it-works">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps to a better report card.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div>
+          <h3>Share your requirement</h3>
+          <p>Tell us your child's class, board, subjects and preferred area — takes under a minute, no account needed.</p>
+        </div>
+        <div class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3M8 11h8M8 15h5"/></svg></div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div>
+          <h3>We match a tutor</h3>
+          <p>Our coordinator hand-picks 2–3 verified tutors from your locality who fit your needs and budget.</p>
+        </div>
+        <div class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 21a4 4 0 0 1-4-4v-1a4 4 0 0 1 4-4M13 3a4 4 0 0 1 4 4v1a4 4 0 0 1-4 4M8 8l-3 3 3 3M16 16l3-3-3-3"/></svg></div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div>
+          <h3>Start learning</h3>
+          <p>Meet your tutor, agree on schedule and start classes — at your home or online.</p>
+        </div>
+        <div class="step-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 1 7l11 5 9-4.09V17h2V7L12 2zm0 7.18L4.24 6 12 3.82 19.76 6 12 9.18zM5 13.18v3.64C5 19.1 8.13 21 12 21s7-1.9 7-4.18v-3.64l-7 3.18-7-3.18z"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOARDS & SUBJECTS ============ -->
+<section id="boards" class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Boards &amp; Subjects</span>
+      <h2>Every board.<br>Every subject.</h2>
+      <p>From nursery worksheets to Class 12 boards, from JEE Advanced to IB Higher Level — our network covers the full spectrum of Indian and international curricula.</p>
+    </div>
+    <div class="board-grid">
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>CBSE</h4><span>Central Board</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>ICSE</h4><span>Council of School Exams</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>SSC</h4><span>Maharashtra State Board</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>IB</h4><span>International Baccalaureate</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>IGCSE</h4><span>Cambridge</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>State Boards</h4><span>All Indian States</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>JEE / NEET</h4><span>Competitive Prep</span></div>
+      <div class="board-card"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 5c3-1.5 6-1.5 9 0v14c-3-1.5-6-1.5-9 0V5zM22 5c-3-1.5-6-1.5-9 0v14c3-1.5 6-1.5 9 0V5z"/></svg><h4>MHT-CET</h4><span>Engineering &amp; Pharmacy</span></div>
+    </div>
+    <div class="subjects-label">Popular Subjects</div>
+    <div class="chip-row">
+      <span class="chip">Mathematics</span><span class="chip">Science</span><span class="chip">Physics</span>
+      <span class="chip">Chemistry</span><span class="chip">Biology</span><span class="chip">English</span>
+      <span class="chip">Marathi</span><span class="chip">Hindi</span><span class="chip">Sanskrit</span>
+      <span class="chip">Social Studies</span><span class="chip">Accountancy</span><span class="chip">Economics</span>
+      <span class="chip">Computer Science</span><span class="chip">JEE Preparation</span><span class="chip">NEET Preparation</span>
+      <span class="chip">MHT-CET</span><span class="chip">Foundation (Class 1–5)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AREAS ============ -->
+<section id="areas">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Pune Coverage</span>
+      <h2>We're where<br>you are.</h2>
+      <p>Home tutors available across every major neighbourhood in Pune — from the old city to the IT corridors. Don't see your area? Message us on WhatsApp.</p>
+      <div style="margin-top:28px;">
+        <a href="https://wa.me/919122701828?text=Hi%2C%20is%20Pune%20Home%20Tutors%20available%20in%20my%20area%3F" target="_blank" rel="noopener" class="btn btn-outline">Ask about your area</a>
+      </div>
+    </div>
+    <div class="area-grid">
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kothrud</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Baner</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Wakad</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Hinjewadi</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Aundh</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Viman Nagar</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kharadi</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Hadapsar</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Camp</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Kalyani Nagar</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Koregaon Park</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Pimpri-Chinchwad</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Warje</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Sinhagad Road</div>
+      <div class="area-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Katraj</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section id="why-us" class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why Pune Home Tutors</span>
+      <h2>A more personal way<br>to find a tutor.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+        <h3>Verified tutors, every single one</h3>
+        <p>We personally interview and verify every tutor's ID, qualifications and subject knowledge before adding them to our network. No third-party listings, no unverified profiles.</p>
+      </div>
+      <div class="why-card">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h3>Human matchmaking</h3>
+        <p>A coordinator personally calls you. No spam, no auto-lists — just a warm conversation and thoughtful matches.</p>
+      </div>
+      <div class="why-card">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <h3>24-hour response</h3>
+        <p>We call you back within a single working day of your request.</p>
+      </div>
+      <div class="why-card">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>
+        <h3>Honest, no-pressure advice</h3>
+        <p>No pushy sales and no hidden costs — just straightforward, honest answers to your questions, always.</p>
+      </div>
+      <div class="why-card" style="grid-column:1 / -1;">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>
+        <h3>Founder-led service</h3>
+        <p>Founded by an engineer who understands the value of structured learning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GET STARTED / FORMS ============ -->
+<section id="get-started" class="get-started">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Get Started</span>
+      <h2>Ready to begin?</h2>
+      <p>Choose below — whether you're a parent looking for a tutor or a teacher looking to join our network.</p>
+    </div>
+
+    <div class="form-shell">
+      <div class="form-illustration" aria-hidden="true">
+        <svg id="illustrationParent" class="active" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="70" r="4" fill="#D9A94A" opacity="0.7"/>
+          <circle cx="250" cy="60" r="5" fill="#1F6A4C" opacity="0.6"/>
+          <circle cx="240" cy="300" r="4" fill="#B9862E" opacity="0.5"/>
+          <ellipse cx="150" cy="345" rx="95" ry="14" fill="#12213E" opacity="0.08"/>
+          <path d="M95 300 Q150 335 205 300 L205 320 Q150 350 95 320 Z" fill="#1C2E52"/>
+          <path d="M105 190 Q150 170 195 190 L200 300 Q150 315 100 300 Z" fill="#B9862E"/>
+          <g transform="translate(150,285)">
+            <path d="M-45 0 Q0 -14 45 0 L45 14 Q0 28 -45 14 Z" fill="#FFFFFF" stroke="#E6DFCF" stroke-width="1.5"/>
+            <path d="M0 -14 L0 28" stroke="#E6DFCF" stroke-width="1.5"/>
+            <path d="M-32 -3 h24" stroke="#1F6A4C" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M-32 4 h20" stroke="#1F6A4C" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M8 -3 h24" stroke="#1F6A4C" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M8 4 h20" stroke="#1F6A4C" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <path d="M108 205 Q75 240 95 280" fill="none" stroke="#B9862E" stroke-width="20" stroke-linecap="round"/>
+          <path d="M192 205 Q225 240 205 280" fill="none" stroke="#B9862E" stroke-width="20" stroke-linecap="round"/>
+          <circle cx="97" cy="282" r="10" fill="#FFD9B0"/>
+          <circle cx="203" cy="282" r="10" fill="#FFD9B0"/>
+          <rect x="140" y="170" width="20" height="20" fill="#FFD9B0"/>
+          <path d="M100 140 Q100 90 150 88 Q200 90 200 140 L200 165 Q150 180 100 165 Z" fill="#12213E"/>
+          <circle cx="150" cy="130" r="44" fill="#FFD9B0"/>
+          <circle cx="106" cy="132" r="8" fill="#FFD9B0"/>
+          <circle cx="194" cy="132" r="8" fill="#FFD9B0"/>
+          <path d="M108 118 Q112 78 150 76 Q188 78 192 118 Q170 100 150 104 Q130 100 108 118Z" fill="#12213E"/>
+          <path d="M150 76 Q160 40 190 60 Q205 90 194 118 Q192 90 175 78 Q165 66 150 76Z" fill="#12213E"/>
+          <path d="M150 76 Q140 40 110 60 Q95 90 106 118 Q108 90 125 78 Q135 66 150 76Z" fill="#12213E"/>
+          <path d="M196 108 Q225 120 215 165 Q205 180 195 165 Q205 135 190 118 Z" fill="#12213E"/>
+          <ellipse cx="134" cy="132" rx="7" ry="10" fill="#12213E"/>
+          <ellipse cx="166" cy="132" rx="7" ry="10" fill="#12213E"/>
+          <circle cx="137" cy="128" r="2.4" fill="#fff"/>
+          <circle cx="169" cy="128" r="2.4" fill="#fff"/>
+          <ellipse cx="122" cy="145" rx="7" ry="4" fill="#B9862E" opacity="0.25"/>
+          <ellipse cx="178" cy="145" rx="7" ry="4" fill="#B9862E" opacity="0.25"/>
+          <path d="M138 152 Q150 160 162 152" fill="none" stroke="#12213E" stroke-width="2.4" stroke-linecap="round"/>
+          <g transform="translate(228,150)">
+            <circle r="24" fill="#1F6A4C"/>
+            <path d="M-9 0 L-2 8 L11 -9" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </svg>
+        <svg id="illustrationTutor" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="255" cy="80" r="4" fill="#D9A94A" opacity="0.7"/>
+          <circle cx="45" cy="110" r="5" fill="#B9862E" opacity="0.5"/>
+          <ellipse cx="150" cy="360" rx="90" ry="12" fill="#12213E" opacity="0.08"/>
+          <g transform="translate(58,150)">
+            <rect x="0" y="0" width="110" height="86" rx="6" fill="#fff" stroke="#E6DFCF" stroke-width="2"/>
+            <path d="M14 22 h50" stroke="#B9862E" stroke-width="3" stroke-linecap="round"/>
+            <path d="M14 38 h70" stroke="#1F6A4C" stroke-width="3" stroke-linecap="round"/>
+            <path d="M14 54 h40" stroke="#12213E" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+            <path d="M75 60 l10 -22 l10 22Z" fill="none" stroke="#D9A94A" stroke-width="2.5" stroke-linejoin="round"/>
+            <rect x="-4" y="86" width="118" height="8" rx="3" fill="#E6DFCF"/>
+          </g>
+          <path d="M138 300 L134 355 L152 355 L154 305Z" fill="#12213E"/>
+          <path d="M182 300 L186 355 L168 355 L166 305Z" fill="#12213E"/>
+          <path d="M138 205 Q160 190 182 205 L188 300 Q160 315 132 300 Z" fill="#1F6A4C"/>
+          <path d="M150 205 L160 225 L170 205 L160 215Z" fill="#fff"/>
+          <path d="M140 215 Q100 230 96 175" fill="none" stroke="#1F6A4C" stroke-width="18" stroke-linecap="round"/>
+          <path d="M180 215 Q205 245 200 280" fill="none" stroke="#1F6A4C" stroke-width="18" stroke-linecap="round"/>
+          <circle cx="97" cy="172" r="9" fill="#FFD9B0"/>
+          <circle cx="200" cy="283" r="9" fill="#FFD9B0"/>
+          <path d="M97 172 L70 150" stroke="#D9A94A" stroke-width="4" stroke-linecap="round"/>
+          <rect x="150" y="185" width="20" height="20" fill="#FFD9B0"/>
+          <circle cx="160" cy="150" r="42" fill="#FFD9B0"/>
+          <circle cx="118" cy="152" r="7" fill="#FFD9B0"/>
+          <circle cx="202" cy="152" r="7" fill="#FFD9B0"/>
+          <path d="M120 140 Q116 100 160 96 Q204 100 200 140 Q198 118 160 112 Q122 118 120 140Z" fill="#12213E"/>
+          <circle cx="146" cy="150" r="12" fill="none" stroke="#12213E" stroke-width="2.6"/>
+          <circle cx="176" cy="150" r="12" fill="none" stroke="#12213E" stroke-width="2.6"/>
+          <path d="M158 150 h6" stroke="#12213E" stroke-width="2.6"/>
+          <circle cx="146" cy="150" r="4" fill="#12213E"/>
+          <circle cx="176" cy="150" r="4" fill="#12213E"/>
+          <path d="M148 168 Q160 176 172 168" fill="none" stroke="#12213E" stroke-width="2.4" stroke-linecap="round"/>
+          <g transform="translate(232,120)">
+            <circle r="22" fill="#D9A94A"/>
+            <path d="M0 -10 v14 M-6 -1 h12" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+      <div class="form-body">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" id="tabParentBtn" role="tab" aria-selected="true" aria-controls="panelParent">I'm a Parent</button>
+        <button class="tab-btn" id="tabTutorBtn" role="tab" aria-selected="false" aria-controls="panelTutor">I'm a Tutor</button>
+      </div>
+
+      <!-- PARENT FORM -->
+      <form class="form-panel active" id="panelParent" novalidate>
+        <div class="form-status" id="parentStatus"></div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="pName">Parent Name <span class="req">*</span></label>
+            <input type="text" id="pName" name="Parent Name" placeholder="Full name" required>
+          </div>
+          <div class="field">
+            <label for="pPhone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="pPhone" name="Phone" placeholder="10 digit mobile number" pattern="[0-9]{10}" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="pStudent">Student Name</label>
+          <input type="text" id="pStudent" name="Student Name" placeholder="Child's name (optional)">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="pArea">Area in Pune <span class="req">*</span></label>
+            <select id="pArea" name="Area" required>
+              <option value="" disabled selected>Select your area</option>
+              <option>Kothrud</option><option>Baner</option><option>Wakad</option><option>Hinjewadi</option>
+              <option>Aundh</option><option>Viman Nagar</option><option>Kharadi</option><option>Hadapsar</option>
+              <option>Camp</option><option>Kalyani Nagar</option><option>Koregaon Park</option><option>Pimpri-Chinchwad</option>
+              <option>Warje</option><option>Sinhagad Road</option><option>Katraj</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pClass">Class / Grade <span class="req">*</span></label>
+            <select id="pClass" name="Class" required>
+              <option value="" disabled selected>Select class</option>
+              <option>Nursery / KG</option>
+              <option>Class 1–5</option><option>Class 6–8</option><option>Class 9–10</option>
+              <option>Class 11–12</option><option>JEE / NEET Aspirant</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="pBoard">Board <span class="req">*</span></label>
+          <select id="pBoard" name="Board" required>
+            <option value="" disabled selected>Select board</option>
+            <option>CBSE</option><option>ICSE</option><option>SSC (Maharashtra State Board)</option>
+            <option>IB</option><option>IGCSE</option><option>Other State Board</option><option>Not applicable</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="pSubjects">Subjects needed <span class="req">*</span></label>
+          <input type="text" id="pSubjects" name="Subjects" placeholder="e.g. Math, Science, English" required>
+        </div>
+
+        <div class="field">
+          <label>Preferred Mode <span class="req">*</span></label>
+          <div class="radio-row">
+            <label class="radio-opt"><input type="radio" name="Preferred Mode" value="Home Tuition" checked required> Home Tuition</label>
+            <label class="radio-opt"><input type="radio" name="Preferred Mode" value="Online" required> Online</label>
+            <label class="radio-opt"><input type="radio" name="Preferred Mode" value="Either" required> Either</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="pDetails">Additional details (optional)</label>
+          <textarea id="pDetails" name="Additional Details" placeholder="Any specific requirement, timing, budget etc."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-block" id="parentSubmitBtn">Request a Tutor Now</button>
+          <div class="or-sep">or</div>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block" id="parentWaBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="#25D366"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.1L2 22l5.1-1.6A11 11 0 1 0 20.5 3.5zM12 20a9 9 0 0 1-4.6-1.3l-.3-.2-3 1 1-2.9-.2-.3A9 9 0 1 1 12 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.3 7.3 0 0 1-2.1-1.3 8 8 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5.2-.4c.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7s1.8 2.8 4.4 3.8a5 5 0 0 0 2.9.6c.6-.1 1.6-.7 1.8-1.3s.2-1.1.2-1.2-.1-.2-.3-.3z"/></svg>
+            Send via WhatsApp instead
+          </a>
+        </div>
+        <p class="form-note">We respect your privacy. Your details will only be used to match you with a tutor.</p>
+      </form>
+
+      <!-- TUTOR FORM -->
+      <form class="form-panel" id="panelTutor" novalidate>
+        <div class="form-status" id="tutorStatus"></div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="tName">Full Name <span class="req">*</span></label>
+            <input type="text" id="tName" name="Full Name" placeholder="Full name" required>
+          </div>
+          <div class="field">
+            <label for="tPhone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="tPhone" name="Phone" placeholder="10 digit mobile number" pattern="[0-9]{10}" required>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="tEmail">Email</label>
+            <input type="email" id="tEmail" name="Email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="tArea">Area in Pune <span class="req">*</span></label>
+            <select id="tArea" name="Area" required>
+              <option value="" disabled selected>Select your area</option>
+              <option>Kothrud</option><option>Baner</option><option>Wakad</option><option>Hinjewadi</option>
+              <option>Aundh</option><option>Viman Nagar</option><option>Kharadi</option><option>Hadapsar</option>
+              <option>Camp</option><option>Kalyani Nagar</option><option>Koregaon Park</option><option>Pimpri-Chinchwad</option>
+              <option>Warje</option><option>Sinhagad Road</option><option>Katraj</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="tQualification">Highest Qualification <span class="req">*</span></label>
+          <input type="text" id="tQualification" name="Qualification" placeholder="e.g. B.Sc Mathematics, B.Ed" required>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="tSubjects">Subjects you teach <span class="req">*</span></label>
+            <input type="text" id="tSubjects" name="Subjects" placeholder="e.g. Physics, Chemistry" required>
+          </div>
+          <div class="field">
+            <label for="tBoards">Boards you can teach <span class="req">*</span></label>
+            <input type="text" id="tBoards" name="Boards" placeholder="e.g. CBSE, ICSE, SSC" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="tExperience">Years of Experience <span class="req">*</span></label>
+          <select id="tExperience" name="Experience" required>
+            <option value="" disabled selected>Select experience</option>
+            <option>Fresher (0–1 years)</option><option>1–3 years</option><option>3–5 years</option>
+            <option>5–10 years</option><option>10+ years</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Preferred Mode <span class="req">*</span></label>
+          <div class="radio-row">
+            <label class="radio-opt"><input type="radio" name="Preferred Mode" value="Home Tuition" checked required> Home Tuition</label>
+            <label class="radio-opt"><input type="radio" name="Preferred Mode" value="Online" required> Online</label>
+            <label class="radio-opt"><input type="radio" name="Preferred Mode" value="Either" required> Either</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="tAbout">About you (optional)</label>
+          <textarea id="tAbout" name="About" placeholder="Teaching style, achievements, availability etc."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-block" id="tutorSubmitBtn">Apply as a Tutor</button>
+          <div class="or-sep">or</div>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block" id="tutorWaBtn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="#25D366"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.1L2 22l5.1-1.6A11 11 0 1 0 20.5 3.5zM12 20a9 9 0 0 1-4.6-1.3l-.3-.2-3 1 1-2.9-.2-.3A9 9 0 1 1 12 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.3 7.3 0 0 1-2.1-1.3 8 8 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5.2-.4c.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7s1.8 2.8 4.4 3.8a5 5 0 0 0 2.9.6c.6-.1 1.6-.7 1.8-1.3s.2-1.1.2-1.2-.1-.2-.3-.3z"/></svg>
+            Send via WhatsApp instead
+          </a>
+        </div>
+        <p class="form-note">We respect your privacy. Your details will only be used to onboard you as a tutor.</p>
+      </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="reviews" class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Parent Voices</span>
+      <h2>Real stories<br>from Pune families.</h2>
+    </div>
+    <div class="review-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;The tutor they matched with my son for Class 10 SSC math was patient and thorough. Marks jumped from 62% to 89% in one year.&rdquo;</p>
+        <div class="who"><b>Sunita R.</b><span>Kothrud, Pune</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Needed an ICSE English tutor at short notice. Got 3 options within 2 days and picked one. Very professional service.&rdquo;</p>
+        <div class="who"><b>Rahul M.</b><span>Wakad, Pune</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;My daughter needed help with IB Chemistry HL. Found an amazing tutor with actual IB experience. Couldn't be happier.&rdquo;</p>
+        <div class="who"><b>Farida K.</b><span>Kalyani Nagar, Pune</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, answered.</h2>
+    </div>
+
+    <div class="faq-toggle" role="tablist">
+      <button class="faq-toggle-btn active" id="faqParentBtn" role="tab" aria-selected="true" data-audience="parent">For Parents</button>
+      <button class="faq-toggle-btn" id="faqTutorBtn" role="tab" aria-selected="false" data-audience="tutor">For Tutors</button>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item" data-audience="parent">
+        <button class="faq-q">How much do home tutors charge in Pune?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Home tuition fees in Pune typically range from ₹4,000–₹12,000 per subject per month, depending on the class, board and tutor's experience. Once we understand your requirement, we share 2–3 tutor options along with their exact fees — there's no fixed platform fee.</p></div>
+      </div>
+      <div class="faq-item" data-audience="parent">
+        <button class="faq-q">Are the tutors verified?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Yes. Every tutor is personally interviewed by our team, and we verify their government ID, academic qualifications and teaching experience before they're added to our network. We never list unverified profiles.</p></div>
+      </div>
+      <div class="faq-item" data-audience="parent">
+        <button class="faq-q">Which boards do you cover?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>We cover CBSE, ICSE, SSC (Maharashtra State Board), IB, IGCSE and other state boards, along with competitive exam prep for JEE, NEET and MHT-CET.</p></div>
+      </div>
+      <div class="faq-item" data-audience="parent">
+        <button class="faq-q">Do you offer online tuition?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Yes. Many of our tutors teach both in person and online, so you can choose whichever mode works best for your child — or a mix of both.</p></div>
+      </div>
+      <div class="faq-item" data-audience="parent">
+        <button class="faq-q">Is there any fee to raise a request?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>No. Raising a request and getting matched with tutors is completely free for parents. You only pay the tutor directly once you've chosen one.</p></div>
+      </div>
+
+      <div class="faq-item" data-audience="tutor" hidden>
+        <button class="faq-q">How do I apply to become a tutor?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Fill in the "I'm a Tutor" form above with your qualifications, subjects and experience — or reach out directly on WhatsApp. Our coordinator will call you to understand your background and next steps.</p></div>
+      </div>
+      <div class="faq-item" data-audience="tutor" hidden>
+        <button class="faq-q">Is there a fee to join as a tutor?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>No. Joining our tutor network is completely free. We only ask for your details so we can match you with families whose requirements fit your subjects, board and area.</p></div>
+      </div>
+      <div class="faq-item" data-audience="tutor" hidden>
+        <button class="faq-q">What qualifications do I need to apply?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>We look for genuine subject expertise, teaching experience — formal or informal — and the ability to explain concepts clearly. Graduates, postgraduates and experienced teachers across all boards and subjects are welcome to apply.</p></div>
+      </div>
+      <div class="faq-item" data-audience="tutor" hidden>
+        <button class="faq-q">How will I be matched with students?<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="faq-a"><p>Once verified, we share your profile with parents whose requirements match your subjects, board and area. You'll be contacted directly so you can discuss schedule and fees with the family yourself.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Pune Home Tutors</h4>
+        <p>Connecting Pune families with verified home &amp; online tutors across all boards and subjects. Personal attention. Local expertise. Better results.</p>
+        <p class="footer-founder">Founded by <b>Er Tripurari Kumar</b><br>B.E. Electronics &amp; Telecommunication</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#get-started" data-tab="parent">Request a Tutor</a></li>
+          <li><a href="#get-started" data-tab="tutor">Become a Tutor</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.4 2.1L8 10.3a16 16 0 0 0 6 6l1.5-1.5a2 2 0 0 1 2.1-.4c1 .4 2 .6 3 .7a2 2 0 0 1 1.4 2.8z"/></svg><a href="tel:+919122701828">+91 91227 01828</a></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="m22 6-10 7L2 6"/><path d="M22 6v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg><a href="mailto:punehometutors@gmail.com">punehometutors1@gmail.com</a></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Pune, Maharashtra, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Pune Home Tutors. All rights reserved.</span>
+      <span>Made in Pune · Serving Maharashtra families</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-stack">
+  <a class="float-btn email-float" href="https://mail.google.com/mail/?view=cm&fs=1&to=punehometutors1@gmail.com&su=Tutor%20Enquiry%20-%20Pune%20Home%20Tutors&body=Hi%2C%20I%27m%20looking%20for%20a%20home%20tutor%20in%20Pune." target="_blank" rel="noopener" aria-label="Email us via Gmail">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m2 6 10 7L22 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+    <span>Email Us</span>
+  </a>
+  <a class="float-btn call-float" href="tel:+919122701828" aria-label="Call us">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.4 2.1L8 10.3a16 16 0 0 0 6 6l1.5-1.5a2 2 0 0 1 2.1-.4c1 .4 2 .6 3 .7a2 2 0 0 1 1.4 2.8z"/></svg>
+    <span>Call Us</span>
+  </a>
+  <a class="float-btn wa-float" href="https://wa.me/919122701828?text=Hi%2C%20I%27m%20looking%20for%20a%20home%20tutor%20in%20Pune." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.1L2 22l5.1-1.6A11 11 0 1 0 20.5 3.5zM12 20a9 9 0 0 1-4.6-1.3l-.3-.2-3 1 1-2.9-.2-.3A9 9 0 1 1 12 20zm5-6.7c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.3 7.3 0 0 1-2.1-1.3 8 8 0 0 1-1.5-1.9c-.2-.3 0-.5.1-.6l.4-.5.2-.4c.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7s1.8 2.8 4.4 3.8a5 5 0 0 0 2.9.6c.6-.1 1.6-.7 1.8-1.3s.2-1.1.2-1.2-.1-.2-.3-.3z"/></svg>
+    <span>Chat on WhatsApp</span>
+  </a>
+</div>
+
+<script>
+/* ======================================================================
+   CONFIG — edit these two lines to connect the forms to your inbox.
+   1. Go to https://web3forms.com, enter your email (punehometutors@gmail.com),
+      and copy the Access Key it emails you (takes ~1 minute, free, no login).
+   2. Paste it below in place of "YOUR_WEB3FORMS_ACCESS_KEY".
+   Until you do this, form submissions will still work via the WhatsApp
+   button on every form, so nothing is broken in the meantime.
+====================================================================== */
+const CONFIG = {
+  web3formsAccessKey: "5ee02c1e-764f-46b4-bcde-a54d2c153fbf",
+  whatsappNumber: "919122701828",
+  notifyEmail: "punehometutors1@gmail.com"
+};
+
+// ---------- Mobile nav ----------
+const menuToggle = document.getElementById('menuToggle');
+const mobileNav = document.getElementById('mobileNav');
+menuToggle.addEventListener('click', () => {
+  const isOpen = mobileNav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', isOpen);
+});
+mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mobileNav.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded', 'false');
+}));
+
+// ---------- Tabs ----------
+// setTab() is the single source of truth for which form is showing.
+// Every entry point into the Get Started section (the tab buttons AND
+// every "Request a Tutor" / "Become a Tutor" link site-wide) goes through
+// this one function, so there's never a case where the visible form,
+// the tab button state, and the illustration are out of sync with each other.
+const tabParentBtn = document.getElementById('tabParentBtn');
+const tabTutorBtn = document.getElementById('tabTutorBtn');
+const panelParent = document.getElementById('panelParent');
+const panelTutor = document.getElementById('panelTutor');
+const illustrationParent = document.getElementById('illustrationParent');
+const illustrationTutor = document.getElementById('illustrationTutor');
+
+function setTab(which){
+  const parentActive = which === 'parent';
+  tabParentBtn.classList.toggle('active', parentActive);
+  tabTutorBtn.classList.toggle('active', !parentActive);
+  tabParentBtn.setAttribute('aria-selected', parentActive);
+  tabTutorBtn.setAttribute('aria-selected', !parentActive);
+  panelParent.classList.toggle('active', parentActive);
+  panelTutor.classList.toggle('active', !parentActive);
+  illustrationParent.classList.toggle('active', parentActive);
+  illustrationTutor.classList.toggle('active', !parentActive);
+}
+tabParentBtn.addEventListener('click', () => setTab('parent'));
+tabTutorBtn.addEventListener('click', () => setTab('tutor'));
+
+// BUG FIX: "Request a Tutor" (header, hero, mobile nav, footer) and
+// "Become a Tutor" (footer) all link to the same #get-started anchor,
+// but only the tab buttons themselves were ever calling setTab(). Clicking
+// "Become a Tutor" scrolled you to the section while silently leaving
+// whichever tab was last active (the Parent form, by default) on screen —
+// the wrong form for someone who wants to apply as a tutor.
+// Fix: every link into this section declares which form it means via
+// data-tab, and a single delegated listener calls the same setTab()
+// used everywhere else — no duplicate state, nothing to fall out of sync.
+document.querySelectorAll('a[href="#get-started"]').forEach(link => {
+  const wantedTab = link.dataset.tab === 'tutor' ? 'tutor' : 'parent';
+  link.addEventListener('click', () => setTab(wantedTab));
+});
+
+// ---------- FAQ accordion ----------
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  q.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(other => {
+      other.classList.remove('open');
+      other.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  });
+});
+
+// ---------- FAQ audience toggle (Parents / Tutors) ----------
+const faqParentBtn = document.getElementById('faqParentBtn');
+const faqTutorBtn = document.getElementById('faqTutorBtn');
+const faqItems = document.querySelectorAll('.faq-item');
+
+function setFaqAudience(which){
+  const parentActive = which === 'parent';
+  faqParentBtn.classList.toggle('active', parentActive);
+  faqTutorBtn.classList.toggle('active', !parentActive);
+  faqParentBtn.setAttribute('aria-selected', parentActive);
+  faqTutorBtn.setAttribute('aria-selected', !parentActive);
+  faqItems.forEach(item => {
+    const show = item.dataset.audience === which;
+    item.hidden = !show;
+    if(!show){
+      item.classList.remove('open');
+      item.querySelector('.faq-a').style.maxHeight = null;
+    }
+  });
+}
+faqParentBtn.addEventListener('click', () => setFaqAudience('parent'));
+faqTutorBtn.addEventListener('click', () => setFaqAudience('tutor'));
+
+// ---------- Shared status/whatsapp helpers ----------
+function showStatus(el, type, message){
+  el.className = 'form-status show ' + type;
+  el.textContent = message;
+  el.scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+
+function buildWaMessage(pairs){
+  const lines = pairs.filter(([,v]) => v && v.trim()).map(([k,v]) => `${k}: ${v}`);
+  return encodeURIComponent(lines.join('\n'));
+}
+
+// ---------- Generic Web3Forms submit ----------
+async function submitToWeb3Forms(formEl, statusEl, submitBtn, subject){
+  const formData = new FormData(formEl);
+  const usingRealKey = CONFIG.web3formsAccessKey && CONFIG.web3formsAccessKey !== 'YOUR_WEB3FORMS_ACCESS_KEY';
+
+  if(!usingRealKey){
+    showStatus(statusEl, 'info', "Email delivery isn't connected yet — click \"Send via WhatsApp instead\" below to reach us right now, or see the README to enable instant email in under a minute.");
+    return;
+  }
+
+  formData.append('access_key', CONFIG.web3formsAccessKey);
+  formData.append('subject', subject);
+  formData.append('from_name', 'Pune Home Tutors Website');
+
+  const original = submitBtn.textContent;
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending…';
+
+  try{
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: formData
+    });
+    const data = await res.json();
+    if(data.success){
+      showStatus(statusEl, 'ok', "Thank you! Your request has been sent. We'll call you back within 24 hours.");
+      formEl.reset();
+    } else {
+      throw new Error(data.message || 'Submission failed');
+    }
+  } catch(err){
+    showStatus(statusEl, 'err', "Something went wrong sending your request. Please use \"Send via WhatsApp instead\" below so we don't miss you.");
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = original;
+  }
+}
+
+// ---------- Parent form ----------
+const parentForm = document.getElementById('panelParent');
+const parentStatus = document.getElementById('parentStatus');
+const parentWaBtn = document.getElementById('parentWaBtn');
+
+function updateParentWaLink(){
+  const mode = parentForm.querySelector('input[name="Preferred Mode"]:checked');
+  const msg = buildWaMessage([
+    ['New Tutor Request', ''],
+    ['Parent Name', document.getElementById('pName').value],
+    ['Phone', document.getElementById('pPhone').value],
+    ['Student Name', document.getElementById('pStudent').value],
+    ['Area', document.getElementById('pArea').value],
+    ['Class', document.getElementById('pClass').value],
+    ['Board', document.getElementById('pBoard').value],
+    ['Subjects', document.getElementById('pSubjects').value],
+    ['Preferred Mode', mode ? mode.value : ''],
+    ['Additional Details', document.getElementById('pDetails').value],
+  ]);
+  parentWaBtn.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${msg}`;
+}
+parentForm.addEventListener('input', updateParentWaLink);
+updateParentWaLink();
+
+parentForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if(!parentForm.checkValidity()){
+    parentForm.reportValidity();
+    return;
+  }
+  updateParentWaLink();
+  submitToWeb3Forms(parentForm, parentStatus, document.getElementById('parentSubmitBtn'), 'New Tutor Request — Pune Home Tutors');
+});
+
+// ---------- Tutor form ----------
+const tutorForm = document.getElementById('panelTutor');
+const tutorStatus = document.getElementById('tutorStatus');
+const tutorWaBtn = document.getElementById('tutorWaBtn');
+
+function updateTutorWaLink(){
+  const mode = tutorForm.querySelector('input[name="Preferred Mode"]:checked');
+  const msg = buildWaMessage([
+    ['New Tutor Application', ''],
+    ['Full Name', document.getElementById('tName').value],
+    ['Phone', document.getElementById('tPhone').value],
+    ['Email', document.getElementById('tEmail').value],
+    ['Area', document.getElementById('tArea').value],
+    ['Qualification', document.getElementById('tQualification').value],
+    ['Subjects', document.getElementById('tSubjects').value],
+    ['Boards', document.getElementById('tBoards').value],
+    ['Experience', document.getElementById('tExperience').value],
+    ['Preferred Mode', mode ? mode.value : ''],
+    ['About', document.getElementById('tAbout').value],
+  ]);
+  tutorWaBtn.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${msg}`;
+}
+tutorForm.addEventListener('input', updateTutorWaLink);
+updateTutorWaLink();
+
+tutorForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if(!tutorForm.checkValidity()){
+    tutorForm.reportValidity();
+    return;
+  }
+  updateTutorWaLink();
+  submitToWeb3Forms(tutorForm, tutorStatus, document.getElementById('tutorSubmitBtn'), 'New Tutor Application — Pune Home Tutors');
+});
+</script>
+</body>
+</html>
